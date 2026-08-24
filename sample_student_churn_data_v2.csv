@@ -1,0 +1,251 @@
+StudentID,Course,Age,Attendance_Percent,Assignments_Submitted,Avg_Quiz_Score,Video_Watch_Hours,Doubt_Sessions_Attended,Fee_Status,Placement_Interest,Mentor_Feedback_Score,Churn
+UPG2000,AI/ML,28,49.4,5,50.8,24.5,2,Paid,Yes,5.0,Yes
+UPG2001,Full Stack Dev,18,81.5,19,27.4,38.9,3,Partial,Yes,4.7,No
+UPG2002,Cloud Computing,31,80.3,16,83.5,22.1,2,Paid,Yes,4.9,No
+UPG2003,Cloud Computing,22,78.5,13,71.7,28.8,2,Paid,Yes,5.0,No
+UPG2004,AI/ML,21,83.3,20,45.4,22.2,1,Scholarship,No,4.1,No
+UPG2005,Full Stack Dev,20,94.4,20,71.3,33.5,4,Pending,No,2.6,No
+UPG2006,Data Science,21,70.2,11,90.4,27.2,1,Paid,Yes,5.0,No
+UPG2007,Full Stack Dev,26,78.3,9,77.6,29.1,5,Paid,Yes,3.9,No
+UPG2008,Digital Marketing,25,67.0,18,56.4,16.1,4,Paid,No,3.7,No
+UPG2009,Digital Marketing,32,54.5,5,71.9,0.5,3,Partial,Yes,2.8,Yes
+UPG2010,Data Science,26,40.2,0,32.9,24.0,5,Paid,Yes,4.8,Yes
+UPG2011,AI/ML,20,79.1,12,38.6,16.8,6,Paid,Yes,4.4,No
+UPG2012,Data Science,32,75.1,20,32.7,0.0,4,Paid,Yes,4.7,No
+UPG2013,AI/ML,24,85.7,16,91.0,21.4,1,Paid,Yes,4.2,No
+UPG2014,Data Science,30,48.5,13,67.3,10.1,0,Partial,Yes,1.6,No
+UPG2015,Cloud Computing,26,100.0,15,59.8,24.3,2,Paid,Yes,4.1,No
+UPG2016,Digital Marketing,26,49.7,7,87.6,21.6,7,Paid,No,2.9,No
+UPG2017,Cloud Computing,24,75.6,11,54.3,18.6,4,Scholarship,Yes,3.1,No
+UPG2018,AI/ML,30,82.7,8,51.9,30.0,1,Paid,Yes,3.6,No
+UPG2019,AI/ML,24,54.7,13,76.2,11.9,0,Partial,Yes,4.3,No
+UPG2020,Cyber Security,25,82.0,10,66.0,36.8,6,Paid,Yes,2.4,No
+UPG2021,Data Science,23,94.5,20,74.2,11.4,4,Paid,No,2.9,No
+UPG2022,Data Science,32,37.6,8,82.8,8.1,2,Paid,No,4.9,No
+UPG2023,Cyber Security,32,58.5,11,91.7,15.3,2,Paid,Yes,4.1,No
+UPG2024,Data Science,18,74.6,15,72.6,24.4,2,Paid,Yes,3.6,No
+UPG2025,Cloud Computing,24,60.8,11,63.2,10.1,1,Paid,Yes,1.6,No
+UPG2026,Cyber Security,28,38.2,9,27.2,0.0,0,Paid,Yes,5.0,Yes
+UPG2027,Data Science,23,52.0,6,60.4,7.4,1,Paid,No,5.0,No
+UPG2028,Digital Marketing,20,20.8,12,38.9,13.3,3,Paid,Yes,3.2,Yes
+UPG2029,Data Science,20,93.9,18,58.9,38.2,4,Partial,Yes,4.3,No
+UPG2030,Full Stack Dev,20,22.5,8,44.3,22.4,1,Pending,Yes,1.7,Yes
+UPG2031,AI/ML,25,48.0,5,69.7,15.6,3,Paid,Yes,2.0,No
+UPG2032,Full Stack Dev,27,95.7,14,35.2,38.3,5,Partial,Yes,4.0,No
+UPG2033,Cloud Computing,20,100.0,20,69.7,13.1,6,Pending,Yes,4.4,No
+UPG2034,Cloud Computing,21,97.9,17,97.9,23.5,3,Scholarship,Yes,2.0,No
+UPG2035,Data Science,22,74.9,20,56.8,11.2,2,Pending,No,1.5,No
+UPG2036,Cloud Computing,26,64.3,12,47.4,4.2,5,Paid,Yes,3.6,No
+UPG2037,Data Science,21,57.8,19,72.2,3.9,3,Scholarship,No,3.8,No
+UPG2038,Full Stack Dev,18,51.2,17,78.5,18.5,5,Pending,Yes,2.6,No
+UPG2039,Data Science,20,32.8,12,42.1,17.7,2,Pending,Yes,3.6,No
+UPG2040,Data Science,28,75.0,20,48.7,9.2,4,Paid,Yes,4.3,No
+UPG2041,Cyber Security,21,72.4,8,80.2,16.9,3,Paid,Yes,5.0,No
+UPG2042,AI/ML,25,15.0,8,53.8,0.0,0,Paid,Yes,3.4,No
+UPG2043,AI/ML,26,58.7,4,56.3,23.1,8,Paid,Yes,3.8,No
+UPG2044,AI/ML,30,80.8,9,100.0,30.8,3,Paid,Yes,2.7,No
+UPG2045,Digital Marketing,24,83.5,13,63.4,28.4,4,Paid,Yes,2.6,No
+UPG2046,Full Stack Dev,18,85.9,17,58.3,36.8,6,Partial,No,4.4,No
+UPG2047,Cloud Computing,26,68.6,15,42.3,29.3,2,Paid,No,4.5,No
+UPG2048,Data Science,18,76.8,20,65.8,36.6,4,Paid,Yes,3.1,No
+UPG2049,Cyber Security,23,69.3,9,67.3,28.3,2,Paid,No,4.9,No
+UPG2050,AI/ML,24,89.9,20,77.6,25.3,7,Paid,Yes,4.6,No
+UPG2051,Data Science,22,91.5,20,76.6,10.2,5,Paid,Yes,3.5,No
+UPG2052,Cyber Security,21,71.7,13,68.8,33.2,2,Partial,Yes,1.4,No
+UPG2053,AI/ML,25,98.2,20,32.6,26.2,6,Pending,Yes,2.8,No
+UPG2054,Cloud Computing,25,80.5,12,37.2,19.3,2,Scholarship,No,2.8,No
+UPG2055,Full Stack Dev,21,38.2,12,45.0,9.5,0,Paid,Yes,4.7,Yes
+UPG2056,Cloud Computing,20,68.5,20,59.4,14.9,5,Paid,Yes,3.6,No
+UPG2057,Cloud Computing,20,59.5,2,44.7,22.5,5,Paid,No,2.7,Yes
+UPG2058,Cloud Computing,23,79.8,6,75.4,32.7,4,Paid,No,2.7,No
+UPG2059,Full Stack Dev,25,58.7,15,26.9,24.6,2,Paid,Yes,3.0,No
+UPG2060,Cloud Computing,26,93.8,10,46.3,16.3,1,Paid,Yes,3.5,No
+UPG2061,Cloud Computing,18,84.2,20,75.4,19.1,5,Paid,Yes,2.5,No
+UPG2062,AI/ML,25,75.1,20,64.2,25.6,9,Paid,Yes,4.3,No
+UPG2063,Cloud Computing,31,63.5,20,60.2,29.4,1,Pending,Yes,2.8,No
+UPG2064,Full Stack Dev,24,82.5,11,80.3,31.9,1,Pending,Yes,3.1,No
+UPG2065,Cloud Computing,24,51.9,8,81.5,16.9,5,Paid,Yes,3.1,No
+UPG2066,Full Stack Dev,31,80.9,15,68.8,20.6,8,Paid,No,3.6,No
+UPG2067,Cyber Security,31,73.2,18,75.1,32.4,1,Paid,Yes,3.6,No
+UPG2068,Full Stack Dev,30,100.0,10,100.0,29.9,2,Scholarship,Yes,4.2,No
+UPG2069,Cyber Security,27,54.8,20,92.8,23.4,2,Partial,Yes,3.9,No
+UPG2070,Full Stack Dev,27,61.8,19,54.8,9.4,0,Partial,Yes,2.0,No
+UPG2071,Digital Marketing,20,31.7,7,73.1,17.9,2,Scholarship,Yes,3.0,No
+UPG2072,Cloud Computing,24,65.5,17,38.1,11.2,1,Paid,Yes,1.6,No
+UPG2073,Digital Marketing,25,71.4,9,52.4,10.6,4,Paid,Yes,3.5,No
+UPG2074,Digital Marketing,22,100.0,19,59.5,22.9,2,Paid,Yes,2.3,No
+UPG2075,Cyber Security,20,76.9,14,29.7,40.6,2,Partial,Yes,4.8,No
+UPG2076,Cloud Computing,29,61.0,17,66.2,11.6,2,Partial,Yes,3.9,No
+UPG2077,Cloud Computing,32,94.0,18,29.2,23.8,4,Paid,No,4.2,No
+UPG2078,Digital Marketing,30,88.2,16,80.6,14.1,3,Paid,Yes,3.3,No
+UPG2079,Data Science,28,82.5,18,55.9,22.4,2,Paid,Yes,5.0,No
+UPG2080,AI/ML,19,67.2,14,44.9,3.6,1,Partial,No,4.3,No
+UPG2081,Cyber Security,23,81.5,18,43.5,46.8,2,Pending,Yes,3.2,No
+UPG2082,Cloud Computing,19,60.7,17,51.6,7.9,5,Paid,Yes,3.5,No
+UPG2083,Full Stack Dev,32,92.2,13,44.7,27.7,5,Paid,Yes,2.7,No
+UPG2084,Full Stack Dev,27,65.8,9,52.8,14.1,1,Partial,Yes,3.0,No
+UPG2085,AI/ML,25,61.6,20,50.3,0.0,3,Paid,Yes,2.4,No
+UPG2086,Cloud Computing,19,73.8,20,49.1,11.4,3,Pending,Yes,2.8,No
+UPG2087,AI/ML,26,63.3,17,57.3,6.5,4,Paid,Yes,4.0,No
+UPG2088,AI/ML,23,67.9,11,60.3,19.5,3,Paid,Yes,3.1,No
+UPG2089,Cyber Security,29,52.3,9,74.7,24.6,6,Partial,No,2.5,Yes
+UPG2090,AI/ML,23,86.2,3,50.2,4.0,4,Paid,Yes,3.4,No
+UPG2091,Cloud Computing,26,49.1,13,51.7,13.5,0,Pending,Yes,3.4,No
+UPG2092,Cloud Computing,29,90.5,11,36.8,9.6,6,Pending,Yes,3.3,No
+UPG2093,Data Science,28,68.2,20,88.9,31.8,4,Paid,Yes,4.2,No
+UPG2094,AI/ML,20,82.5,20,75.1,19.4,6,Paid,Yes,4.5,No
+UPG2095,Cloud Computing,28,40.3,13,34.5,12.3,2,Partial,Yes,4.2,No
+UPG2096,Data Science,23,76.5,20,78.6,18.7,0,Partial,Yes,4.3,No
+UPG2097,Digital Marketing,26,55.6,4,57.1,31.8,1,Scholarship,Yes,4.9,Yes
+UPG2098,Digital Marketing,27,90.2,18,60.1,22.9,6,Paid,Yes,3.9,No
+UPG2099,Cloud Computing,22,65.0,13,75.9,22.0,6,Paid,Yes,5.0,No
+UPG2100,Cyber Security,25,90.6,20,80.9,9.7,1,Paid,Yes,2.6,No
+UPG2101,Digital Marketing,24,61.8,17,56.1,0.0,0,Scholarship,Yes,2.7,No
+UPG2102,Cloud Computing,24,74.3,14,87.4,21.8,3,Partial,No,3.2,Yes
+UPG2103,Cyber Security,26,77.3,19,74.8,8.2,2,Pending,No,3.9,No
+UPG2104,AI/ML,23,38.2,18,70.9,21.1,1,Partial,Yes,3.4,Yes
+UPG2105,AI/ML,25,69.7,17,74.3,22.8,4,Paid,Yes,4.5,No
+UPG2106,Cyber Security,20,70.6,7,78.8,23.3,2,Partial,No,3.8,No
+UPG2107,Data Science,27,79.7,11,66.5,23.3,3,Paid,Yes,4.0,No
+UPG2108,Cyber Security,25,100.0,12,55.7,13.9,4,Pending,Yes,4.3,No
+UPG2109,Cyber Security,28,67.3,13,50.3,19.6,0,Paid,Yes,5.0,No
+UPG2110,AI/ML,24,100.0,16,62.9,26.3,4,Paid,Yes,3.7,No
+UPG2111,Cloud Computing,26,74.7,16,77.1,20.0,5,Pending,Yes,3.0,No
+UPG2112,Full Stack Dev,28,61.8,7,80.9,22.2,2,Paid,Yes,3.1,No
+UPG2113,Digital Marketing,23,79.3,16,34.8,17.8,2,Paid,No,3.9,Yes
+UPG2114,Cyber Security,22,57.0,19,61.2,8.3,5,Paid,Yes,3.5,Yes
+UPG2115,AI/ML,25,62.4,6,58.0,18.2,4,Pending,No,1.7,Yes
+UPG2116,AI/ML,27,79.4,20,100.0,8.4,5,Pending,Yes,3.4,No
+UPG2117,Full Stack Dev,25,52.5,11,34.1,2.8,1,Partial,Yes,3.4,Yes
+UPG2118,Full Stack Dev,24,84.0,14,81.9,12.2,3,Paid,Yes,3.3,No
+UPG2119,Cyber Security,20,62.0,12,45.0,12.2,4,Pending,Yes,2.7,Yes
+UPG2120,Digital Marketing,22,65.4,15,57.0,25.8,5,Paid,No,3.8,No
+UPG2121,Data Science,18,83.2,15,56.6,34.9,1,Paid,Yes,4.1,No
+UPG2122,AI/ML,23,55.4,13,69.3,22.6,2,Paid,Yes,3.7,No
+UPG2123,Digital Marketing,19,90.2,20,65.2,28.2,5,Paid,Yes,2.6,No
+UPG2124,AI/ML,31,76.0,18,74.6,21.2,3,Partial,No,3.9,No
+UPG2125,Data Science,20,71.0,13,48.1,9.0,2,Paid,Yes,2.4,No
+UPG2126,Digital Marketing,18,48.5,16,37.5,9.0,0,Scholarship,No,3.8,No
+UPG2127,Cloud Computing,19,84.5,16,44.2,7.3,5,Paid,No,3.8,No
+UPG2128,Digital Marketing,32,52.7,11,21.5,13.4,0,Pending,Yes,3.7,Yes
+UPG2129,AI/ML,25,70.5,20,88.9,34.4,0,Partial,No,4.2,No
+UPG2130,Full Stack Dev,25,89.7,10,66.6,34.5,4,Paid,Yes,4.1,No
+UPG2131,Cyber Security,21,91.2,18,100.0,27.5,5,Paid,Yes,3.5,No
+UPG2132,Digital Marketing,22,50.0,7,35.7,4.9,0,Pending,Yes,1.8,Yes
+UPG2133,Full Stack Dev,30,79.7,5,52.7,21.0,3,Paid,Yes,3.6,No
+UPG2134,Cyber Security,32,35.2,4,47.2,18.2,0,Paid,Yes,3.9,No
+UPG2135,Full Stack Dev,27,82.5,20,45.6,16.9,5,Paid,Yes,3.2,No
+UPG2136,AI/ML,23,63.4,9,76.1,28.9,2,Scholarship,No,5.0,No
+UPG2137,Full Stack Dev,30,52.2,12,50.7,1.4,5,Paid,Yes,2.9,No
+UPG2138,Data Science,32,84.9,12,70.4,26.0,1,Pending,No,3.9,Yes
+UPG2139,AI/ML,18,60.0,9,76.0,27.7,1,Paid,No,4.6,No
+UPG2140,Cyber Security,19,100.0,14,78.8,28.8,3,Scholarship,Yes,2.0,No
+UPG2141,Full Stack Dev,27,100.0,11,75.8,27.6,2,Pending,No,1.7,No
+UPG2142,Cyber Security,25,67.4,18,57.6,12.2,3,Paid,Yes,1.2,No
+UPG2143,AI/ML,25,51.6,11,42.7,14.7,3,Partial,No,5.0,No
+UPG2144,Cloud Computing,18,53.5,7,57.5,18.9,3,Paid,Yes,2.9,No
+UPG2145,AI/ML,28,78.5,20,79.7,8.2,5,Partial,No,3.2,No
+UPG2146,Full Stack Dev,23,72.9,11,59.8,44.5,4,Scholarship,Yes,3.0,No
+UPG2147,Cloud Computing,26,97.7,9,43.2,20.4,7,Pending,Yes,3.9,No
+UPG2148,Data Science,20,100.0,15,71.3,34.1,3,Pending,Yes,3.7,No
+UPG2149,Full Stack Dev,32,80.8,16,86.7,30.2,2,Paid,Yes,3.4,No
+UPG2150,Cyber Security,31,77.1,15,49.3,18.9,5,Partial,Yes,3.3,No
+UPG2151,Cyber Security,18,58.4,17,65.3,11.0,1,Paid,Yes,3.4,No
+UPG2152,Cloud Computing,28,66.4,13,62.4,19.4,9,Paid,No,4.5,No
+UPG2153,AI/ML,22,75.9,19,69.3,19.8,2,Pending,Yes,1.5,No
+UPG2154,Data Science,22,64.0,18,59.6,24.2,6,Paid,Yes,4.1,No
+UPG2155,Cloud Computing,18,81.8,19,44.8,4.5,1,Pending,Yes,5.0,No
+UPG2156,Full Stack Dev,27,100.0,8,55.1,13.4,9,Paid,No,1.4,No
+UPG2157,AI/ML,23,75.5,14,42.8,26.5,2,Paid,Yes,5.0,No
+UPG2158,AI/ML,26,69.5,7,34.8,19.0,5,Scholarship,No,3.2,Yes
+UPG2159,Cyber Security,24,99.4,20,70.9,34.0,6,Scholarship,Yes,4.7,No
+UPG2160,AI/ML,28,76.7,6,56.5,11.9,2,Paid,Yes,3.6,No
+UPG2161,Cyber Security,23,63.1,20,74.0,15.7,0,Paid,No,2.9,No
+UPG2162,Digital Marketing,23,83.1,19,46.6,28.6,2,Paid,Yes,3.2,No
+UPG2163,Full Stack Dev,25,63.6,17,28.3,18.6,5,Paid,Yes,2.7,No
+UPG2164,Cloud Computing,26,51.0,14,57.5,32.9,0,Paid,Yes,3.7,No
+UPG2165,Cloud Computing,19,76.2,17,89.8,53.9,0,Paid,Yes,4.2,No
+UPG2166,Digital Marketing,18,57.4,20,75.5,24.0,2,Pending,Yes,4.0,No
+UPG2167,AI/ML,23,90.8,18,81.7,31.4,4,Pending,No,4.0,No
+UPG2168,Data Science,26,68.1,15,41.0,29.0,1,Paid,Yes,2.9,No
+UPG2169,Cyber Security,24,73.1,13,50.7,33.0,3,Pending,Yes,1.2,No
+UPG2170,Cloud Computing,30,79.4,14,100.0,6.2,3,Paid,Yes,2.9,No
+UPG2171,Cyber Security,24,69.4,16,52.2,28.3,1,Paid,No,4.0,No
+UPG2172,Data Science,27,68.8,16,60.6,5.5,2,Scholarship,Yes,5.0,No
+UPG2173,Cyber Security,27,77.9,5,64.6,40.7,5,Scholarship,Yes,1.7,No
+UPG2174,Full Stack Dev,26,54.8,14,64.0,14.7,2,Pending,Yes,2.9,No
+UPG2175,Cyber Security,18,63.5,11,78.6,19.9,3,Paid,No,3.1,No
+UPG2176,Data Science,29,73.5,8,79.5,0.0,3,Paid,Yes,3.2,No
+UPG2177,AI/ML,21,68.0,8,69.4,17.3,4,Paid,Yes,4.9,No
+UPG2178,Cloud Computing,24,80.1,13,83.6,26.3,1,Paid,Yes,2.9,No
+UPG2179,Cyber Security,24,51.3,9,50.3,10.1,5,Paid,Yes,3.3,No
+UPG2180,Full Stack Dev,25,67.0,10,57.2,22.6,0,Paid,Yes,3.6,No
+UPG2181,Digital Marketing,21,54.7,11,60.7,16.0,2,Scholarship,No,1.9,Yes
+UPG2182,Data Science,23,75.0,10,34.5,8.3,2,Paid,Yes,4.5,No
+UPG2183,Digital Marketing,21,73.1,16,97.7,3.3,6,Pending,Yes,2.3,No
+UPG2184,Data Science,22,67.8,17,53.1,36.0,3,Paid,No,3.1,No
+UPG2185,Digital Marketing,24,80.7,20,76.1,14.6,1,Partial,Yes,5.0,No
+UPG2186,Full Stack Dev,26,55.7,16,49.0,29.8,4,Paid,Yes,1.6,No
+UPG2187,Full Stack Dev,24,29.4,7,34.9,15.7,1,Paid,Yes,3.4,Yes
+UPG2188,Cyber Security,27,90.9,17,55.8,32.3,2,Partial,No,3.4,No
+UPG2189,Cyber Security,25,60.5,11,69.3,7.2,2,Paid,Yes,5.0,No
+UPG2190,Cloud Computing,26,66.9,10,68.4,10.1,1,Pending,Yes,3.9,Yes
+UPG2191,Full Stack Dev,27,77.9,14,57.5,26.9,6,Pending,No,2.3,No
+UPG2192,Data Science,20,61.6,16,37.0,22.1,1,Paid,Yes,3.8,No
+UPG2193,Data Science,18,68.1,11,68.1,29.0,9,Paid,No,5.0,No
+UPG2194,Full Stack Dev,25,68.4,10,66.4,28.3,3,Scholarship,Yes,3.9,No
+UPG2195,Full Stack Dev,21,95.0,16,41.4,24.1,4,Paid,Yes,4.9,No
+UPG2196,Full Stack Dev,27,82.2,10,56.4,14.7,5,Paid,Yes,3.3,Yes
+UPG2197,Cyber Security,23,100.0,18,38.3,14.6,3,Pending,No,3.0,No
+UPG2198,Cloud Computing,18,100.0,17,67.9,38.5,4,Partial,No,3.6,No
+UPG2199,Digital Marketing,18,76.7,8,85.6,27.4,4,Pending,Yes,5.0,No
+UPG2200,Data Science,27,71.4,17,63.3,30.7,2,Pending,Yes,2.0,No
+UPG2201,Cyber Security,21,100.0,20,51.4,15.1,7,Paid,Yes,4.4,No
+UPG2202,Digital Marketing,22,78.7,15,69.1,12.7,0,Pending,Yes,3.4,No
+UPG2203,Digital Marketing,19,60.5,15,82.8,20.3,1,Paid,Yes,3.6,No
+UPG2204,AI/ML,21,71.2,17,66.6,25.3,3,Scholarship,Yes,3.1,No
+UPG2205,Digital Marketing,27,73.5,6,72.1,23.5,4,Paid,Yes,2.8,No
+UPG2206,Cloud Computing,22,90.5,20,71.7,20.0,4,Paid,Yes,1.9,No
+UPG2207,AI/ML,23,86.9,10,53.4,5.6,2,Scholarship,Yes,3.4,No
+UPG2208,Data Science,24,100.0,15,42.2,22.7,9,Pending,Yes,4.7,No
+UPG2209,Full Stack Dev,29,100.0,18,67.5,23.6,5,Paid,Yes,4.0,No
+UPG2210,AI/ML,18,67.8,13,48.2,24.3,4,Paid,Yes,3.3,No
+UPG2211,Full Stack Dev,27,88.6,20,79.4,25.1,1,Paid,No,3.0,No
+UPG2212,AI/ML,24,38.1,17,88.6,30.9,2,Pending,No,4.7,No
+UPG2213,Cloud Computing,24,71.9,8,52.9,20.7,1,Pending,Yes,5.0,No
+UPG2214,Digital Marketing,24,93.2,12,64.7,2.9,5,Paid,Yes,4.1,No
+UPG2215,AI/ML,18,85.5,13,81.7,17.3,2,Paid,Yes,4.6,No
+UPG2216,Full Stack Dev,24,94.0,16,86.7,17.6,6,Pending,Yes,2.5,No
+UPG2217,Data Science,27,64.2,13,76.0,25.7,4,Paid,Yes,4.0,No
+UPG2218,Digital Marketing,26,81.7,10,63.0,29.3,1,Paid,Yes,3.1,No
+UPG2219,AI/ML,23,94.8,20,52.8,19.8,3,Paid,No,1.0,No
+UPG2220,Data Science,28,62.0,15,72.1,34.5,3,Scholarship,No,4.9,No
+UPG2221,Data Science,23,68.1,14,55.9,24.4,2,Paid,Yes,4.9,No
+UPG2222,AI/ML,19,82.1,20,61.0,10.1,1,Partial,Yes,4.4,No
+UPG2223,Full Stack Dev,28,53.2,8,46.3,11.1,2,Pending,No,3.6,Yes
+UPG2224,Data Science,21,50.9,13,59.4,23.8,1,Partial,Yes,4.4,No
+UPG2225,Digital Marketing,22,56.0,5,70.7,10.7,7,Partial,No,4.2,Yes
+UPG2226,Data Science,26,43.5,11,40.8,17.7,0,Pending,Yes,3.5,Yes
+UPG2227,Cloud Computing,21,79.0,10,64.0,30.6,5,Paid,Yes,3.4,No
+UPG2228,Cyber Security,19,52.3,17,64.7,18.1,1,Pending,Yes,4.1,No
+UPG2229,Cyber Security,20,71.7,1,94.3,27.9,1,Partial,Yes,2.3,No
+UPG2230,Data Science,30,88.8,16,45.1,20.0,2,Scholarship,No,2.7,No
+UPG2231,Full Stack Dev,30,73.2,18,25.9,10.9,4,Paid,Yes,3.0,No
+UPG2232,Cloud Computing,20,41.6,18,42.7,19.0,0,Partial,Yes,3.6,Yes
+UPG2233,Digital Marketing,23,60.3,9,56.2,8.5,0,Scholarship,Yes,4.3,No
+UPG2234,Data Science,18,44.0,17,69.1,19.5,1,Paid,Yes,1.6,No
+UPG2235,Data Science,20,58.1,15,85.9,24.9,3,Paid,Yes,5.0,No
+UPG2236,AI/ML,31,42.4,13,41.2,11.4,1,Pending,Yes,1.9,Yes
+UPG2237,Cyber Security,27,100.0,14,73.0,23.9,3,Paid,Yes,3.4,No
+UPG2238,AI/ML,24,80.9,19,48.8,22.7,1,Scholarship,No,4.4,No
+UPG2239,Cloud Computing,25,65.8,10,43.5,25.6,5,Pending,No,3.2,Yes
+UPG2240,Cyber Security,21,57.7,8,62.4,44.4,1,Paid,Yes,3.5,No
+UPG2241,Full Stack Dev,27,91.2,14,58.4,37.7,3,Partial,Yes,3.8,No
+UPG2242,Cyber Security,23,63.1,6,64.6,14.2,3,Paid,Yes,2.3,No
+UPG2243,Digital Marketing,25,50.8,16,28.0,22.8,2,Paid,Yes,3.4,No
+UPG2244,AI/ML,27,66.7,6,45.8,16.3,4,Paid,Yes,4.2,No
+UPG2245,Data Science,24,97.7,5,79.4,33.2,2,Paid,No,4.7,No
+UPG2246,AI/ML,25,87.2,20,68.2,25.0,3,Scholarship,Yes,4.2,No
+UPG2247,Digital Marketing,23,100.0,15,86.8,32.2,3,Paid,No,4.3,No
+UPG2248,Digital Marketing,25,72.4,15,80.0,23.8,2,Pending,Yes,3.6,No
+UPG2249,Data Science,25,52.9,7,35.7,2.6,4,Scholarship,No,4.4,Yes

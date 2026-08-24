@@ -1,0 +1,80 @@
+# upGrad Student Churn Analysis & Risk Prediction Dashboard
+
+**Learner Name:** VENKATESHWARAN A  
+**Domain:** Education & EdTech Analytics  
+**Submission:** Industry Capstone Project (Project Showcase - 2026)
+
+---
+
+## 📌 Project Overview
+The Student Churn Analysis & Risk Prediction Dashboard is an end-to-end Machine Learning web application designed to solve student retention challenges across EdTech platforms. By tracking real-time academic and engagement indicators—such as attendance percentage, weekly platform logins, assignment scores, and support tickets—the system identifies high-risk learners before they disengage and provides actionable intervention strategies for academic counselors.
+
+---
+
+## 🎯 Key Objectives
+- Early Churn Detection: Predict student dropout likelihood with >80% accuracy before mid-course milestones.
+- Automated Analytics: Deliver dynamic exploratory data analysis (EDA) charts replacing static manual reporting.
+- Proactive Retention: Provide targeted recommendations to help mentors conduct timely 1-on-1 counseling interventions.
+
+---
+
+## 🚀 Application Features
+- Dataset Ingestion & Overview: Upload student CSV records to view summary statistics, class distributions, and data quality metrics.
+- Exploratory Data Analysis (EDA): Interactive Plotly visualizations for attendance patterns, quiz score distributions, and feature correlation heatmaps.
+- Multi-Model Machine Learning: Train and benchmark 5 classification models (Logistic Regression, Decision Trees, Random Forest, Support Vector Classifier, and K-Nearest Neighbors).
+- Model Evaluation & Comparison: Real-time accuracy metrics, classification reports, and feature importance rankings.
+- Actionable Retention Recommendations: Prescriptive guidance and outreach recommendations based on individual student risk scores.
+
+---
+
+## 🛠️ Tech Stack
+- Language: Python 3.10+
+- Frontend / UI: Streamlit
+- Machine Learning: Scikit-Learn
+- Data Manipulation: Pandas, NumPy
+- Visualizations: Plotly, Seaborn, Matplotlib
+
+---
+
+## 🏗️ System Architecture & Pipeline Flow
+Raw Student CSV Data ➔ Data Preprocessing & Cleaning (Pandas/NumPy) ➔ Feature Engineering & Target Encoding ➔ Scikit-Learn Multi-Model ML Classification ➔ Interactive Streamlit UI Dashboard & Business Insights
+
+---
+
+## 📊 Dataset Schema & Metrics
+
+| Feature Name | Data Type | Business Relevance |
+| :--- | :--- | :--- |
+| Student_ID | String / Categorical | Unique identifier for each student |
+| Course_Name | Categorical | Enrolled program or specialization track |
+| Attendance_Percent | Numeric (Float) | Percentage of live sessions and workshops attended |
+| Avg_Score | Numeric (Float) | Average academic score across quizzes and assignments |
+| Logins_Per_Week | Numeric (Integer) | Frequency of weekly access to the LMS portal |
+| Support_Tickets | Numeric (Integer) | Number of queries or tickets raised to the helpdesk |
+| Fee_Status | Categorical | Tuition payment status (Paid / Pending) |
+| Churn | Categorical / Binary | Target Label (1 = Churned / Dropped out, 0 = Active) |
+
+---
+
+## 💻 Installation & Local Setup (All 4 Steps)
+
+Step 1: Clone the GitHub Repository
+git clone https://github.com/vw636029-prog/upGrad-Student-Churn-Analysis.git
+cd upGrad-Student-Churn-Analysis
+
+Step 2: Create and Activate Virtual Environment
+python -m venv venv
+venv\Scripts\activate
+
+Step 3: Install Required Dependencies
+pip install -r requirements.txt
+
+Step 4: Run the Streamlit Dashboard
+streamlit run app.py
+
+---
+
+## 📈 Expected Business Outcomes
+- Higher Completion Rates: Identifies at-risk learners early to reduce platform dropouts by over 15–20%.
+- Revenue Protection: Safeguards institutional fee collections and lowers student acquisition costs.
+- Advisor Efficiency: Automates data analysis so student success teams can focus directly on targeted 1-on-1 counseling.
